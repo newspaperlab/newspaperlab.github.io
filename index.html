@@ -278,7 +278,7 @@ function armTimeout(utterance, delay) {
   }, delay);
 }
 function pump() {
-  if (active || !queue.length) return;
+  if (active) { renderPlayback(); return; }
   while (queue.length) {
     const item = queue.shift();
     if (!permitted(item)) { record(item, "운영 시간 외"); continue; }
