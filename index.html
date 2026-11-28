@@ -241,7 +241,6 @@ let captionParts = [];
 let captionIndex = 0;
 const cues = {
   start: [[659, .15], [880, .26]],
-  end: [[659, .14], [440, .26]],
   clean: [[392, .09], [523, .09], [784, .16]],
   cleaned: [[523, .075], [659, .075], [784, .075], [1047, .19]],
   safety: [[880, .25], [610, .23], [0, .09], [880, .25], [610, .23], [0, .09], [880, .25], [610, .45]],
@@ -471,12 +470,7 @@ function pump() {
       boundaryLength = Math.max(1, event.charLength || item.text.slice(event.charIndex).split(/\s/)[0].length);
     };
     utterance.onend = () => {
-      if (currentUtterance !== utterance) return;
-      clearTimeout(playTimer);
-      speechStarted = false;
-      currentUtterance = null;
-      renderPlayback();
-      playCue("end", item, () => finish("완료"));
+      if (currentUtterance === utterance) finish("완료");
     };
     utterance.onerror = event => {
       if (currentUtterance !== utterance) return;
