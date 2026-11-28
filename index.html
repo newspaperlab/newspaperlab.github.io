@@ -2,18 +2,44 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>UNION BOT · 안내방송</title>
 <style>
 :root{color-scheme:dark;--bg:#101315;--panel:#1a1e21;--line:#32383b;--text:#f4f7f5;--muted:#b4bfbb;--lime:#d1fc73;--mint:#7ef4c0;--red:#ffaaa8;font:15px/1.55 system-ui,sans-serif}
-*{box-sizing:border-box}body{background:var(--bg);color:var(--text);margin:0}button,input,textarea,select{font:inherit;color:inherit}button,input,textarea,select{border:1px solid var(--line);border-radius:9px;background:#242a2e;padding:.63rem .8rem}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--mint)}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--mint);outline-offset:2px}label{display:grid;gap:.25rem;min-width:0}input[type=range]{accent-color:var(--lime);width:100%;padding:0}input[type=checkbox]{accent-color:var(--lime)}textarea{width:100%;min-height:94px;resize:vertical}.template-line{min-height:56px}select{max-width:100%}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.15rem,5vw,3.6rem);letter-spacing:-.075em;line-height:1.08}h2{font-size:1.23rem;letter-spacing:-.04em}h3{font-size:1rem}.muted,small{color:var(--muted)}small{display:block}.row{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.spread{justify-content:space-between}.primary{color:#192007;background:var(--lime);border-color:var(--lime)}.danger{color:var(--red)}.tag{padding:.24rem .6rem;border-radius:30px;border:1px solid #465643;color:var(--mint);font:650 .75rem/1.6 system-ui,sans-serif;white-space:nowrap}.layout{max-width:1180px;margin:auto;padding:0 24px 48px}header{border-bottom:1px solid var(--line);padding:16px 0}header strong{letter-spacing:.13em}.hero{padding:33px 0 24px}.hero p{margin-top:9px}.dashboard{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px;align-items:start}#admin[hidden]+aside{grid-column:1/-1;width:min(100%,690px);justify-self:center}body.face-mode #admin[hidden]+aside{margin:auto}.stack{display:grid;gap:14px}.card{border:1px solid var(--line);background:var(--panel);padding:18px;border-radius:16px}.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.inline{display:flex;align-items:center;gap:.35rem}.pulse{width:9px;height:9px;background:var(--mint);border-radius:50%;display:inline-block;margin-right:4px}.screen{position:relative;overflow:hidden;min-height:250px;display:grid;place-items:center;border:1px solid #314642;border-radius:13px;background:radial-gradient(ellipse at center,#172d29,#0a1313 70%)}.screen:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 6px,#ffffff05 7px 8px);pointer-events:none}.face{position:relative;width:min(80%,270px);height:158px;color:var(--mint);--mouth:.12;--eye:1;--look:0px;--brow:0px}.eyes{position:absolute;inset:35px 18px auto;display:flex;justify-content:space-around;transform:translateX(var(--look))}.eye{width:25%;height:52px;background:currentColor;border-radius:42% 42% 37% 37%;transform:scaleY(var(--eye));box-shadow:0 0 28px #7ef4c060}.brow{position:absolute;top:-16px;width:22%;height:6px;background:currentColor;border-radius:8px;opacity:.8;transform:translateY(var(--brow)) rotate(-8deg)}.brow:first-child{left:14%}.brow:nth-child(2){right:14%;transform:translateY(var(--brow)) rotate(8deg)}.mouth{position:absolute;top:108px;left:37%;width:26%;height:40px;background:currentColor;border-radius:15% 15% 48% 48%;transform:scaleY(var(--mouth));box-shadow:0 0 22px #7ef4c052}.face.alert{color:#ffbd9c}.face.promo{color:#e0baff}.now{overflow-wrap:anywhere;font-weight:680;min-height:2.2rem}.meter{height:8px;background:#2d3735;border-radius:99px;overflow:hidden}.meter span{display:block;width:0;height:100%;background:var(--mint);border-radius:inherit}.tabs{border-bottom:1px solid var(--line);padding-bottom:10px}.tabs button[aria-pressed=true]{color:var(--lime);border-color:#748c53;background:#2c3621}.entry{border-top:1px solid var(--line);padding:10px 0;display:grid;gap:6px;overflow-wrap:anywhere}.entry button{padding:.3rem .55rem;font-size:.83rem}.entry:last-child{padding-bottom:0}.feedback{min-height:24px;color:var(--mint);overflow-wrap:anywhere}.error{color:var(--red)}.subtle{font-size:.86rem}body.face-mode .hero,body.face-mode #admin,body.face-mode #statusPanel,body.face-mode #publicNote{display:none}body.face-mode .dashboard{display:block;padding-top:24px}body.face-mode .screen{min-height:62vh}body.face-mode .face{transform:scale(1.4)}[hidden]{display:none!important}#mic{touch-action:none}.empty{color:var(--muted);font-size:.9rem}@media(max-width:760px){.layout{padding-inline:14px}.dashboard{grid-template-columns:1fr}.hero{padding-top:24px}.card{padding:14px}.screen{min-height:205px}}@media(max-width:390px){.controls,.fields{grid-template-columns:1fr}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--text);margin:0}button,input,textarea,select{font:inherit;color:inherit}button,input,textarea,select{border:1px solid var(--line);border-radius:9px;background:#242a2e;padding:.63rem .8rem}button{cursor:pointer;font-weight:650}button:hover{border-color:var(--mint)}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--mint);outline-offset:2px}label{display:grid;gap:.25rem;min-width:0}input[type=range]{accent-color:var(--lime);width:100%;padding:0}input[type=checkbox]{accent-color:var(--lime)}textarea{width:100%;min-height:94px;resize:vertical}.template-line{min-height:56px}select{max-width:100%}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.15rem,5vw,3.6rem);letter-spacing:-.075em;line-height:1.08}h2{font-size:1.23rem;letter-spacing:-.04em}h3{font-size:1rem}.muted,small{color:var(--muted)}small{display:block}.row{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.spread{justify-content:space-between}.primary{color:#192007;background:var(--lime);border-color:var(--lime)}.danger{color:var(--red)}.tag{padding:.24rem .6rem;border-radius:30px;border:1px solid #465643;color:var(--mint);font:650 .75rem/1.6 system-ui,sans-serif;white-space:nowrap}.layout{max-width:1180px;margin:auto;padding:0 24px 48px}header{border-bottom:1px solid var(--line);padding:16px 0}header strong{letter-spacing:.13em}.hero{padding:33px 0 24px}.hero p{margin-top:9px}.dashboard{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px;align-items:start}#admin[hidden]+aside{grid-column:1/-1;width:min(100%,690px);justify-self:center}.stack{display:grid;gap:14px}.card{border:1px solid var(--line);background:var(--panel);padding:18px;border-radius:16px}.controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.inline{display:flex;align-items:center;gap:.35rem}.pulse{width:9px;height:9px;background:var(--mint);border-radius:50%;display:inline-block;margin-right:4px}.screen{position:relative;overflow:hidden;min-height:250px;display:grid;place-items:center;border:1px solid #314642;border-radius:13px;background:radial-gradient(ellipse at center,#172d29,#0a1313 70%)}.screen:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 6px,#ffffff05 7px 8px);pointer-events:none}.face{position:relative;width:min(80%,270px);height:158px;color:var(--mint);--mouth:.12;--eye:1;--look:0px;--brow:0px}.eyes{position:absolute;inset:35px 18px auto;display:flex;justify-content:space-around;transform:translateX(var(--look))}.eye{width:25%;height:52px;background:currentColor;border-radius:42% 42% 37% 37%;transform:scaleY(var(--eye));box-shadow:0 0 28px #7ef4c060}.brow{position:absolute;top:-16px;width:22%;height:6px;background:currentColor;border-radius:8px;opacity:.8;transform:translateY(var(--brow)) rotate(-8deg)}.brow:first-child{left:14%}.brow:nth-child(2){right:14%;transform:translateY(var(--brow)) rotate(8deg)}.mouth{position:absolute;top:108px;left:37%;width:26%;height:40px;background:currentColor;border-radius:15% 15% 48% 48%;transform:scaleY(var(--mouth));box-shadow:0 0 22px #7ef4c052}.face.alert{color:#ffbd9c}.face.promo{color:#e0baff}.now{overflow-wrap:anywhere;font-weight:680;min-height:2.2rem}.meter{height:8px;background:#2d3735;border-radius:99px;overflow:hidden}.meter span{display:block;width:0;height:100%;background:var(--mint);border-radius:inherit}.tabs{border-bottom:1px solid var(--line);padding-bottom:10px}.tabs button[aria-pressed=true]{color:var(--lime);border-color:#748c53;background:#2c3621}.entry{border-top:1px solid var(--line);padding:10px 0;display:grid;gap:6px;overflow-wrap:anywhere}.entry button{padding:.3rem .55rem;font-size:.83rem}.entry:last-child{padding-bottom:0}.feedback{min-height:24px;color:var(--mint);overflow-wrap:anywhere}.error{color:var(--red)}.subtle{font-size:.86rem}[hidden]{display:none!important}#mic{touch-action:none}.empty{color:var(--muted);font-size:.9rem}@media(max-width:760px){.layout{padding-inline:14px}.dashboard{grid-template-columns:1fr}.hero{padding-top:24px}.card{padding:14px}.screen{min-height:205px}}@media(max-width:390px){.controls,.fields{grid-template-columns:1fr}}
+
+.face-mode{overflow:hidden}
+.face-mode header,.face-mode .hero,.face-mode .preview-heading,.face-mode #previewTools{display:none}
+.face-mode .layout{max-width:none;padding:0}
+.face-mode .dashboard{display:block}
+.face-mode #admin[hidden]+aside{display:block;width:100%}
+.face-mode #robotPanel{position:relative;display:block;padding:0;border:0;border-radius:0;height:100vh;height:100dvh;overflow:hidden;background:#090f10}
+.face-mode .screen{position:absolute;inset:0;border:0;border-radius:0;min-height:0;touch-action:manipulation;user-select:none;-webkit-tap-highlight-color:transparent;background:radial-gradient(ellipse at 50% 43%,#15322c,#0a1716 61%,#080e10)}
+.face-mode .face{width:min(94vw,143dvh);height:min(88vw,80dvh);margin-top:-9dvh;transition:color .22s ease}
+.face-mode .eyes{inset:28% 2% auto}
+.face-mode .eye{height:clamp(28px,min(20vw,20dvh),260px);box-shadow:0 0 6vmin #7ef4c04d}
+.face-mode .brow{top:-24%;height:10%;width:23%}
+.face-mode .mouth{top:68%;height:27%;width:34%;left:33%;border-radius:24% 24% 48% 48%}
+.face-mode .face.cleaning{color:#94d8ff}
+.face-mode .face.alert{color:#ff916e}
+.face-mode .face.promo{color:#e0baff}
+.face-mode .screen.safety{background:radial-gradient(ellipse at center,#38211f,#130e10 73%)}
+.face-mode #now{position:absolute;left:50%;bottom:max(6dvh,calc(env(safe-area-inset-bottom) + 12px));transform:translateX(-50%);width:max-content;max-width:min(91vw,1150px);min-height:0;padding:.35em .72em;border:1px solid #f4fff229;background:#080d10e8;border-radius:.5em;text-align:center;font-size:clamp(1.05rem,min(5vw,6dvh),3.2rem);line-height:1.36;word-break:keep-all;text-wrap:balance;pointer-events:none}
+#faceAudio{position:absolute;top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));background:#101b1bdc}
+#pinDialog{width:min(92vw,380px);max-height:94dvh;border:1px solid var(--line);padding:20px;background:var(--panel);color:var(--text);border-radius:16px}
+#pinDialog::backdrop{background:#080d10cf;backdrop-filter:blur(8px)}
+#pinDots{text-align:center;font:700 1.8rem/1.4 system-ui;letter-spacing:.23em}
+#keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+#keypad button{min-height:44px;touch-action:manipulation}
+#pinError{min-height:1.5em;text-align:center;color:var(--red)}
+@media(orientation:landscape) and (max-height:475px){#pinDialog{padding:9px 13px}#pinDialog .stack{gap:4px}#pinDots{font-size:1.1rem}#keypad button{min-height:30px;padding:.16rem .5rem}}
 </style>
 </head>
-<body>
+<body class="face-mode">
 <div class="layout">
-<header class="row spread"><strong>UNION BOT</strong><div class="row"><button id="faceMode">로봇 얼굴 모드</button><button id="adminMode">관리자 데모</button></div></header>
-<section class="hero"><div class="row"><span class="tag">브라우저 테스트</span></div><h1>안내방송 콘솔</h1><p class="muted" id="publicNote">한국어 TTS, 예약 방송, 로봇 표정을 한 기기에서 체험할 수 있어요. 관리자 데모는 누구나 열 수 있어요.</p></section>
+<header class="row spread"><strong>UNION BOT</strong><button id="faceMode">로봇 얼굴 모드</button></header>
+<section class="hero"><div class="row"><span class="tag">브라우저 테스트</span></div><h1>안내방송 콘솔</h1></section>
 <div class="dashboard">
 <div id="admin" class="stack" hidden>
 <section class="card stack">
@@ -47,6 +73,7 @@
 <div id="phrases" class="stack" hidden><h3>저장한 문구</h3><div id="phraseList"></div><h3>최근 방송 기록</h3><div id="history"></div></div>
 <div id="settings" class="stack" hidden>
 <label class="inline"><input id="enabled" type="checkbox">TTS 음성 출력 사용</label>
+<label class="inline"><input id="effectsEnabled" type="checkbox">방송 효과음 사용</label>
 <label class="inline"><input id="localOnly" type="checkbox">기기에 설치된 한국어 음성만 표시</label>
 <label>기본 음성<select id="defaultVoice"></select></label>
 <div class="controls"><label>기본 음량 <output id="defaultVolumeValue"></output><input id="defaultVolume" type="range" min="0" max="100"></label><label>기본 속도 <output id="defaultRateValue"></output><input id="defaultRate" type="range" min=".6" max="1.5" step=".05"></label><label>높낮이 <output id="pitchValue"></output><input id="pitch" type="range" min=".5" max="1.5" step=".05"></label></div>
@@ -56,16 +83,30 @@
 </section>
 </div>
 <aside class="stack">
-<section class="card stack">
-<div class="row spread"><h2>로봇 얼굴</h2><span class="tag" id="speaker"><i class="pulse"></i>스피커 대기</span></div>
-<div class="screen" aria-hidden="true"><div class="face" id="face"><div class="eyes"><i class="brow"></i><i class="brow"></i><i class="eye"></i><i class="eye"></i></div><i class="mouth"></i></div></div>
-<div class="row spread"><span class="muted" id="motion">로봇 대기</span><button id="enableAudio">소리 켜기</button></div>
+<section class="card stack" id="robotPanel">
+<div class="row spread preview-heading"><h2>로봇 얼굴</h2><span class="tag" id="speaker"><i class="pulse"></i>스피커 대기</span></div>
+<div class="screen" id="faceSurface" aria-hidden="true"><div class="face" id="face"><div class="eyes"><i class="brow"></i><i class="brow"></i><i class="eye"></i><i class="eye"></i></div><i class="mouth"></i></div></div>
+<div class="row spread" id="previewTools"><span class="muted" id="motion">로봇 대기</span><button id="enableAudio">소리 켜기</button></div>
+<button id="faceAudio">소리 켜기</button>
 <p class="now" id="now" aria-live="polite">방송 대기 중</p>
 </section>
 <section class="card stack" id="statusPanel" hidden><div class="row spread"><h2>다음 방송</h2><span class="tag" id="queueCount">0개</span></div><div id="queue"></div><small>안전 → 긴급 → 마이크 → 일반 → 주행 → 홍보 → 대기</small></section>
 </aside>
 </div>
 </div>
+<dialog id="pinDialog" aria-labelledby="pinTitle">
+<div class="stack">
+<div class="row spread"><h2 id="pinTitle">관리자 번호</h2><button id="pinClose" autofocus>닫기</button></div>
+<p id="pinDots" aria-label="입력한 숫자 0개">○ ○ ○ ○</p>
+<div id="keypad" aria-label="숫자 키패드">
+<button data-digit="1">1</button><button data-digit="2">2</button><button data-digit="3">3</button>
+<button data-digit="4">4</button><button data-digit="5">5</button><button data-digit="6">6</button>
+<button data-digit="7">7</button><button data-digit="8">8</button><button data-digit="9">9</button>
+<button id="pinClear">지우기</button><button data-digit="0">0</button><button id="pinSubmit" class="primary">확인</button>
+</div>
+<p id="pinError" role="status"></p>
+</div>
+</dialog>
 <script>
 "use strict";
 const $ = id => document.getElementById(id);
@@ -88,7 +129,7 @@ const events = {
   shutdown: ["종료", "다음에 또 만나요!", 5]
 };
 const defaults = {
-  settings: { enabled: true, localOnly: false, voice: "", volume: 90, rate: 1, pitch: 1 },
+  settings: { enabled: true, effectsEnabled: true, localOnly: false, voice: "", volume: 90, rate: 1, pitch: 1 },
   events: Object.fromEntries(Object.entries(events).map(([key, [label, text, priority]]) => [
     key, { lines: [text], enabled: true, voice: "", cooldown: priority === 1 ? 3 : 30, volume: null, waypoint: "" }
   ])),
@@ -123,16 +164,56 @@ function action(label, run) {
   button.addEventListener("click", run);
   return button;
 }
-let admin = false;
-function showMode(faceOnly = false) {
+const demoPin = "2580";
+let faceOnly = true;
+let faceTaps = 0;
+let pinEntry = "";
+const pinDialog = $("pinDialog");
+function showMode(robotMode) {
+  faceOnly = robotMode;
+  faceTaps = 0;
   document.body.classList.toggle("face-mode", faceOnly);
-  $("admin").hidden = !admin || faceOnly;
-  $("statusPanel").hidden = !admin || faceOnly;
-  $("adminMode").textContent = admin ? "관리자 닫기" : "관리자 데모";
-  $("faceMode").textContent = faceOnly ? "얼굴 모드 닫기" : "로봇 얼굴 모드";
+  $("admin").hidden = faceOnly;
+  $("statusPanel").hidden = faceOnly;
+  renderPlayback();
 }
-click("adminMode", () => { admin = !admin; showMode(); });
-click("faceMode", () => showMode(!document.body.classList.contains("face-mode")));
+function renderPin() {
+  $("pinDots").textContent = Array.from({ length: 4 }, (_, index) => index < pinEntry.length ? "●" : "○").join(" ");
+  $("pinDots").setAttribute("aria-label", "입력한 숫자 " + pinEntry.length + "개");
+}
+click("faceMode", () => {
+  if (active?.kind === "mic" || micRequest) endMic();
+  showMode(true);
+});
+click("faceSurface", () => {
+  if (!faceOnly || pinDialog.open) return;
+  if (++faceTaps < 10) return;
+  faceTaps = 0;
+  pinEntry = "";
+  $("pinError").textContent = "";
+  renderPin();
+  pinDialog.showModal();
+});
+document.querySelectorAll("[data-digit]").forEach(button => {
+  button.addEventListener("click", () => {
+    if (pinEntry.length >= 4) return;
+    pinEntry += button.dataset.digit;
+    $("pinError").textContent = "";
+    renderPin();
+  });
+});
+click("pinClear", () => { pinEntry = pinEntry.slice(0, -1); renderPin(); });
+click("pinClose", () => pinDialog.close());
+click("pinSubmit", () => {
+  if (pinEntry !== demoPin) {
+    $("pinError").textContent = pinEntry.length < 4 ? "숫자 4자리를 입력해 주세요." : "관리자 번호가 일치하지 않아요.";
+    if (pinEntry.length === 4) pinEntry = "";
+    renderPin();
+    return;
+  }
+  pinDialog.close();
+  showMode(false);
+});
 document.querySelectorAll("[data-tab]").forEach(button => {
   button.addEventListener("click", () => {
     document.querySelectorAll("[data-tab]").forEach(tab => {
@@ -155,8 +236,86 @@ let boundaryAt = 0;
 let boundaryLength = 1;
 let startedAt = 0;
 let currentUtterance = null;
+let speechStarted = false;
 let playTimer = 0;
 let pauseAt = 0;
+let effectsContext;
+let currentCue = null;
+let captionParts = [];
+let captionIndex = 0;
+const cues = {
+  start: [[659, .095], [880, .16]],
+  end: [[659, .085], [440, .15]],
+  clean: [[392, .09], [523, .09], [784, .16]],
+  cleaned: [[523, .075], [659, .075], [784, .075], [1047, .19]],
+  safety: [[830, .085], [0, .06], [830, .085], [0, .045], [415, .20]],
+  obstacle: [[660, .10], [440, .17]],
+  error: [[470, .14], [320, .21]],
+  patrol: [[440, .075], [660, .09], [880, .14]],
+  patrolDone: [[784, .075], [587, .09], [523, .14]],
+  home: [[587, .10], [494, .10], [392, .14]],
+  arrived: [[523, .075], [784, .19]],
+  waypoint: [[740, .10], [988, .13]],
+  promo: [[587, .08], [740, .08], [880, .17]],
+  shutdown: [[659, .09], [523, .09], [349, .17]]
+};
+function armEffects() {
+  if (!state.settings.effectsEnabled || !window.AudioContext) return;
+  try {
+    effectsContext ||= new AudioContext();
+    if (effectsContext.state === "suspended") effectsContext.resume().catch(() => {});
+  } catch {}
+}
+function stopCue() {
+  if (!currentCue) return;
+  clearTimeout(currentCue.timer);
+  currentCue.notes.forEach(note => { try { note.stop(); } catch {} });
+  currentCue = null;
+}
+function playCue(name, item, done = () => {}) {
+  stopCue();
+  const context = effectsContext;
+  const volume = (item.options?.volume ?? state.settings.volume) / 100;
+  if (item.preview || !state.settings.effectsEnabled || !volume || context?.state !== "running") {
+    done();
+    return;
+  }
+  const notes = [];
+  let time = context.currentTime + .018;
+  for (const [frequency, duration] of cues[name]) {
+    if (frequency) {
+      const oscillator = context.createOscillator();
+      const gain = context.createGain();
+      oscillator.type = name === "safety" ? "triangle" : "sine";
+      oscillator.frequency.value = frequency;
+      gain.gain.setValueAtTime(0, time);
+      gain.gain.linearRampToValueAtTime(volume * .13, time + .014);
+      gain.gain.exponentialRampToValueAtTime(.0001, time + duration);
+      oscillator.connect(gain).connect(context.destination);
+      oscillator.onended = () => { oscillator.disconnect(); gain.disconnect(); };
+      oscillator.start(time);
+      oscillator.stop(time + duration);
+      notes.push(oscillator);
+    }
+    time += duration + .022;
+  }
+  currentCue = { notes, timer: setTimeout(() => {
+    currentCue = null;
+    done();
+  }, Math.max(0, (time - context.currentTime) * 1000)) };
+}
+function makeCaptions(text) {
+  return [...text.matchAll(/.{1,36}(?:\s+|$)|.{1,36}/gu)]
+      .map(match => ({ start: match.index, text: match[0].trim() }))
+      .filter(part => part.text);
+}
+function paintCaption(index = captionIndex) {
+  const caption = $("now");
+  const text = active && (faceOnly ? captionParts[index]?.text : active.text);
+  caption.hidden = faceOnly && !text;
+  const label = text ? (paused ? "일시정지 · " : "") + text : "방송 대기 중";
+  if (caption.textContent !== label) caption.textContent = label;
+}
 function koreanVoices() {
   return (synth?.getVoices() || []).filter(voice =>
     /^ko(?:[-_]|$)/i.test(voice.lang) && (!state.settings.localOnly || voice.localService)
@@ -202,11 +361,14 @@ function permitted(item) {
   return operating && !inWindow(now, quietStart, quietEnd);
 }
 function renderPlayback() {
-  $("now").textContent = active ? (paused ? "일시정지 · " : "") + active.text : "방송 대기 중";
+  paintCaption();
+  $("faceAudio").hidden = !faceOnly || audioReady;
   $("pause").textContent = paused ? "재개" : "일시정지";
-  $("pause").disabled = !active || active.kind === "mic";
+  $("pause").disabled = !currentUtterance || !speechStarted;
   $("stop").disabled = !active && !queue.length && !micRequest;
   $("face").classList.toggle("alert", active?.priority <= 2);
+  $("faceSurface").classList.toggle("safety", active?.priority === 1);
+  $("face").classList.toggle("cleaning", ["clean", "cleaned"].includes(active?.cue));
   $("face").classList.toggle("promo", active?.priority === 6);
   $("queueCount").textContent = queue.length + "개";
   $("queue").replaceChildren();
@@ -231,11 +393,14 @@ function unlockAudio() {
     speakerStatus("TTS 미지원", true);
     return false;
   }
+  armEffects();
   audioReady = true;
+  $("faceAudio").hidden = true;
   $("enableAudio").textContent = "스피커 테스트";
   speakerStatus("이 기기 스피커");
   return true;
 }
+click("faceAudio", () => { unlockAudio(); renderPlayback(); });
 click("enableAudio", () => {
   if (unlockAudio()) enqueue("스피커가 준비되었습니다.", 4, {}, { preview: true });
 });
@@ -259,6 +424,8 @@ function releaseMic() {
 function finish(result, { next = true } = {}) {
   const item = active;
   active = null;
+  stopCue();
+  speechStarted = false;
   paused = false;
   currentUtterance = null;
   clearTimeout(playTimer);
@@ -284,6 +451,8 @@ function pump() {
     if (!permitted(item)) { record(item, "운영 시간 외"); continue; }
     if (!state.settings.enabled || !audioReady) { record(item, "음성 출력 대기"); continue; }
     active = item;
+    captionParts = makeCaptions(item.text);
+    captionIndex = 0;
     startedAt = performance.now();
     boundaryAt = 0;
     speakerStatus("이 기기 스피커");
@@ -299,15 +468,26 @@ function pump() {
     utterance.pitch = state.settings.pitch;
     utterance.onstart = () => {
       if (currentUtterance !== utterance) return;
+      speechStarted = true;
       startedAt = performance.now();
+      renderPlayback();
       armTimeout(utterance, Math.max(16000, item.text.length * 900 / utterance.rate));
     };
     utterance.onboundary = event => {
       if (currentUtterance !== utterance) return;
+      while (captionParts[captionIndex + 1]?.start <= event.charIndex) captionIndex++;
+      paintCaption();
       boundaryAt = performance.now();
       boundaryLength = Math.max(1, event.charLength || item.text.slice(event.charIndex).split(/\s/)[0].length);
     };
-    utterance.onend = () => { if (currentUtterance === utterance) finish("완료"); };
+    utterance.onend = () => {
+      if (currentUtterance !== utterance) return;
+      clearTimeout(playTimer);
+      speechStarted = false;
+      currentUtterance = null;
+      renderPlayback();
+      playCue("end", item, () => finish("완료"));
+    };
     utterance.onerror = event => {
       if (currentUtterance !== utterance) return;
       notice("음성 출력 실패 (" + event.error + "). 한국어 TTS 음성을 확인해 주세요.", true);
@@ -320,8 +500,17 @@ function pump() {
       finish("오류");
       return;
     }
-    synth.speak(utterance);
-    armTimeout(utterance, 8000);
+    const speak = () => {
+      if (currentUtterance !== utterance) return;
+      armTimeout(utterance, 8000);
+      synth.speak(utterance);
+    };
+    if (item.priority <= 2) {
+      playCue(item.cue || "safety", item);
+      speak();
+    } else {
+      playCue(item.cue || "start", item, speak);
+    }
     break;
   }
   renderPlayback();
@@ -401,6 +590,8 @@ async function startMic() {
     if (active) finish("마이크 방송으로 중단", { next: false });
     mic = { stream, context, analyzer, samples: new Float32Array(analyzer.fftSize) };
     active = { kind: "mic", text: "마이크 입력 테스트 중", priority: 3 };
+    captionParts = makeCaptions(active.text);
+    captionIndex = 0;
     $("micState").textContent = "마이크 연결됨 · 전송 없음";
     notice("말하면 얼굴과 음량 표시가 움직여요.");
     renderPlayback();
@@ -446,6 +637,10 @@ function animate(time) {
     speechPeak = Math.max(level, speechPeak * .84);
   } else if (active && !paused && (currentUtterance && (synth.speaking || boundaryAt))) {
     const elapsed = time - startedAt;
+    if (!boundaryAt && speechStarted && captionParts[captionIndex + 1]?.start <= elapsed / 180 * (active.options.rate ?? state.settings.rate)) {
+      captionIndex++;
+      paintCaption();
+    }
     const index = Math.max(0, Math.floor(elapsed / (115 / (active.options.rate ?? state.settings.rate))));
     const char = active.text[index % active.text.length];
     const emphasis = /[!?！?]/.test(active.text);
@@ -519,7 +714,7 @@ function fireEvent(key) {
     notice("최소 반복 간격을 기다리는 중이에요.");
     return;
   }
-  if (unlockAudio() && enqueue(randomLine(config.lines), priority, config)) lastEvent.set(key, now);
+  if (unlockAudio() && enqueue(randomLine(config.lines), priority, config, { cue: Object.hasOwn(cues, key) ? key : undefined })) lastEvent.set(key, now);
 }
 change("event", loadEvent);
 click("addLine", () => addLine());
@@ -646,6 +841,12 @@ function checkJobs() {
 setInterval(checkJobs, 1000);
 
 const settings = state.settings;
+$("effectsEnabled").checked = settings.effectsEnabled;
+change("effectsEnabled", () => {
+  settings.effectsEnabled = checked("effectsEnabled");
+  if (settings.effectsEnabled) armEffects();
+  persist();
+});
 $("enabled").checked = settings.enabled;
 change("enabled", () => {
   settings.enabled = checked("enabled");
@@ -676,7 +877,7 @@ renderVoices();
 loadEvent();
 renderJobs();
 renderCollections();
-renderPlayback();
+showMode(true);
 requestAnimationFrame(animate);
 </script>
 </body>
